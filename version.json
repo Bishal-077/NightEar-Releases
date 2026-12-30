@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/Bishal-077/NightEar-Releases/releases/latest/download/NightEar.apk",
+  "notes": "Added smooth aesthetic UI, screen-off monitoring, and in-app OTA update checker."
+}
