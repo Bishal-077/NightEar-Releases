@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
+  "versionCode": 5,
+  "versionName": "1.3.1",
   "apkUrl": "https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk",
-  "notes": "Added Night/Month/Year reports (400-night retention), Delete Night & Clear Month/Year/All controls, native A4 PDF export, and one-tap Send to Google Keep."
+  "notes": "Fixed in-app APK updater (UI-thread launch, ClipData URI grant, Android 11+ queries, fallback installer & Open in Browser button, v1+v2+v3 signing)."
 }

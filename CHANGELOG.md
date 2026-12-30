@@ -2,6 +2,18 @@
 
 All notable releases of **NightEar** for Android are documented here.
 
+## [1.3.1] — 2026-12-30 (`versionCode: 5`)
+### Fixed
+- **In-app APK installer reliability:** launches on the Android UI thread, attaches `ClipData` and explicit `grantUriPermission` for resolved installer targets, validates ZIP/APK magic bytes, and falls back to `ACTION_INSTALL_PACKAGE`.
+- Added `<queries>` package visibility for **Google Keep** (`com.google.android.keep`) and APK installer intents on Android 11–15 (`targetSdk 35`).
+- Added an **Open in Browser** fallback button directly inside **Settings → App Updates** for phones whose OEM restricts in-app APK installs.
+
+### Artifacts
+- APK: `NightEar.apk` (`70,450 bytes`, Android 8.0–15)
+- SHA-256: `272410a44e585db5db74f4f37d0489e13c35c76cac692836b57e9719618d341e`
+
+---
+
 ## [1.3.0] — 2026-12-30 (`versionCode: 4`)
 ### Added
 - **Night / Month / Year report views** right inside the **Report** tab with `<` / `>` period navigation, daily stacked bar chart (Month), 12-month drill-down chart (Year), and 400-night local retention.

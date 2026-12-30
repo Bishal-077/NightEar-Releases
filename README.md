@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk">
-      <img src="https://img.shields.io/badge/Download-NightEar_v1.3.0_APK-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="Download NightEar v1.3.0 APK" />
+      <img src="https://img.shields.io/badge/Download-NightEar_v1.3.1_APK-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="Download NightEar v1.3.1 APK" />
     </a>
     <a href="./CHANGELOG.md">
       <img src="https://img.shields.io/badge/Release_Date-Dec_30%2C_2026-11223A?style=for-the-badge&labelColor=0D1626" alt="Release Date Dec 30, 2026" />
@@ -46,14 +46,14 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Version** | `v1.3.0` (`versionCode: 4`) |
+| **Version** | `v1.3.1` (`versionCode: 5`) |
 | **Release Date** | December 30, 2026 |
 | **Compatibility** | Android 8.0 Oreo through Android 15 (`minSdk 26`, `targetSdk 35`) |
 | **Package Name** | `com.nightear.app` |
 | **File Size** | `70,450 bytes` (~68.8 KB) |
 | **Signing** | APK Signature Scheme v2 & v3 (persistent release key for seamless in-app upgrades) |
-| **SHA-256** | `c558137a65ccb1cb9c1514eea88a59a68179e6e87d311414969b13fd7334f401` |
-| **Direct Download** | [**NightEar.apk (v1.3.0)**](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk) |
+| **SHA-256** | `272410a44e585db5db74f4f37d0489e13c35c76cac692836b57e9719618d341e` |
+| **Direct Download** | [**NightEar.apk (v1.3.1)**](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk) |
 | **OTA Manifest** | [`version.json`](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/version.json) |
 
 ---
