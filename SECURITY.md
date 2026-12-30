@@ -7,9 +7,9 @@ To verify a downloaded APK locally:
 ```bash
 sha256sum NightEar.apk
 ```
-Compare the output against the checksum listed for **v1.3.1**:
+Compare the output against the checksum listed for **v1.3.2**:
 ```
-272410a44e585db5db74f4f37d0489e13c35c76cac692836b57e9719618d341e
+7219a58c6783c57e4866320c314b5fa48a0b7a22d0b1d094c82676c2e0829ad4
 ```
 
 ## OTA Update Security

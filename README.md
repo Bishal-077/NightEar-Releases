@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk">
-      <img src="https://img.shields.io/badge/Download-NightEar_v1.3.1_APK-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="Download NightEar v1.3.1 APK" />
+      <img src="https://img.shields.io/badge/Download-NightEar_v1.3.2_APK-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="Download NightEar v1.3.2 APK" />
     </a>
     <a href="./CHANGELOG.md">
       <img src="https://img.shields.io/badge/Release_Date-Dec_30%2C_2026-11223A?style=for-the-badge&labelColor=0D1626" alt="Release Date Dec 30, 2026" />
@@ -46,14 +46,14 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Version** | `v1.3.1` (`versionCode: 5`) |
+| **Version** | `v1.3.2` (`versionCode: 6`) |
 | **Release Date** | December 30, 2026 |
 | **Compatibility** | Android 8.0 Oreo through Android 15 (`minSdk 26`, `targetSdk 35`) |
 | **Package Name** | `com.nightear.app` |
 | **File Size** | `70,450 bytes` (~68.8 KB) |
 | **Signing** | APK Signature Scheme v2 & v3 (persistent release key for seamless in-app upgrades) |
-| **SHA-256** | `272410a44e585db5db74f4f37d0489e13c35c76cac692836b57e9719618d341e` |
-| **Direct Download** | [**NightEar.apk (v1.3.1)**](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk) |
+| **SHA-256** | `7219a58c6783c57e4866320c314b5fa48a0b7a22d0b1d094c82676c2e0829ad4` |
+| **Direct Download** | [**NightEar.apk (v1.3.2)**](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk) |
 | **OTA Manifest** | [`version.json`](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/version.json) |
 
 ---
@@ -154,6 +154,8 @@ Read the full [Privacy Policy](./PRIVACY.md) and [Security Policy](./SECURITY.md
 
 | Version | Build | Date | Highlights |
 | :--- | :---: | :--- | :--- |
+| **`v1.3.2`** | `6` | Dec 30, 2026 | Visible trash/delete icon on every Night report (including Sample Night) and History row, plus clean empty state with Show Sample restore |
+| **`v1.3.1`** | `5` | Dec 30, 2026 | Fixed in-app APK updater (UI-thread launch, ClipData URI grants, Android 11+ queries, fallback installer, Open in Browser button) |
 | **`v1.3.0`** | `4` | Dec 30, 2026 | Night/Month/Year reports (400-night retention), Delete Night & Clear Month/Year/All controls, native A4 PDF export, one-tap Send to Google Keep |
 | **`v1.2.0`** | `3` | Dec 30, 2026 | Cough, wheeze/breathing, moan/fever cues, loud speech detection, Ultra Low Power Mode, 8-lane timeline, raw OTA feed |
 | **`v1.1.0`** | `2` | Dec 30, 2026 | Smooth midnight UI redesign, 60 fps visualizer, OLED fade, in-app OTA updater, private source split |

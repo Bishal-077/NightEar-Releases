@@ -2,6 +2,17 @@
 
 All notable releases of **NightEar** for Android are documented here.
 
+## [1.3.2] — 2026-12-30 (`versionCode: 6`)
+### Added
+- **Visible trash / delete icon** directly inside every **Night** report header, **Month** night list row, and **Settings → Past Nights** row — including the **Sample Night** preview.
+- **Clear Sample** / **Delete Night** action stays visible on first launch, and clearing shows a clean empty state with a **Show Sample** restore button.
+
+### Artifacts
+- APK: `NightEar.apk` (`70,450 bytes`, Android 8.0–15)
+- SHA-256: `7219a58c6783c57e4866320c314b5fa48a0b7a22d0b1d094c82676c2e0829ad4`
+
+---
+
 ## [1.3.1] — 2026-12-30 (`versionCode: 5`)
 ### Fixed
 - **In-app APK installer reliability:** launches on the Android UI thread, attaches `ClipData` and explicit `grantUriPermission` for resolved installer targets, validates ZIP/APK magic bytes, and falls back to `ACTION_INSTALL_PACKAGE`.
