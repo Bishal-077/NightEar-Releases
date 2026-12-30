@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.3.0",
   "apkUrl": "https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk",
-  "notes": "Added cough, wheeze/heavy breathing, moan/fever cues, loud speech detection, and Ultra Low Power mode (RMS pre-gating cuts overnight CPU ~70-85%)."
+  "notes": "Added Night/Month/Year reports (400-night retention), Delete Night & Clear Month/Year/All controls, native A4 PDF export, and one-tap Send to Google Keep."
 }

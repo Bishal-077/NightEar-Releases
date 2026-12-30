@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk">
-      <img src="https://img.shields.io/badge/Download-NightEar_v1.2.0_APK-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="Download NightEar v1.2.0 APK" />
+      <img src="https://img.shields.io/badge/Download-NightEar_v1.3.0_APK-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="Download NightEar v1.3.0 APK" />
     </a>
     <a href="./CHANGELOG.md">
       <img src="https://img.shields.io/badge/Release_Date-Dec_30%2C_2026-11223A?style=for-the-badge&labelColor=0D1626" alt="Release Date Dec 30, 2026" />
@@ -15,7 +15,7 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/APK_Size-56.8_KB-0D1626?style=flat-square&color=60A5FA" alt="APK Size" />
+    <img src="https://img.shields.io/badge/APK_Size-68.8_KB-0D1626?style=flat-square&color=60A5FA" alt="APK Size" />
     <img src="https://img.shields.io/badge/Audio_Privacy-100%25_On--Device-0D1626?style=flat-square&color=38D9A9" alt="100% On-Device" />
     <img src="https://img.shields.io/badge/Battery-Ultra_Low_Power-0D1626?style=flat-square&color=F6B44A" alt="Ultra Low Power" />
     <img src="https://img.shields.io/badge/Updates-Automatic_OTA-0D1626?style=flat-square&color=A991FA" alt="Automatic OTA" />
@@ -46,14 +46,14 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Version** | `v1.2.0` (`versionCode: 3`) |
+| **Version** | `v1.3.0` (`versionCode: 4`) |
 | **Release Date** | December 30, 2026 |
 | **Compatibility** | Android 8.0 Oreo through Android 15 (`minSdk 26`, `targetSdk 35`) |
 | **Package Name** | `com.nightear.app` |
-| **File Size** | `58,162 bytes` (~56.8 KB) |
+| **File Size** | `70,450 bytes` (~68.8 KB) |
 | **Signing** | APK Signature Scheme v2 & v3 (persistent release key for seamless in-app upgrades) |
-| **SHA-256** | `0b14f17c6690b1bf0d36511daaca4da492107c88f57cebe34a9aa423b9c679e3` |
-| **Direct Download** | [**NightEar.apk (v1.2.0)**](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk) |
+| **SHA-256** | `c558137a65ccb1cb9c1514eea88a59a68179e6e87d311414969b13fd7334f401` |
+| **Direct Download** | [**NightEar.apk (v1.3.0)**](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk) |
 | **OTA Manifest** | [`version.json`](https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/version.json) |
 
 ---
@@ -154,6 +154,7 @@ Read the full [Privacy Policy](./PRIVACY.md) and [Security Policy](./SECURITY.md
 
 | Version | Build | Date | Highlights |
 | :--- | :---: | :--- | :--- |
+| **`v1.3.0`** | `4` | Dec 30, 2026 | Night/Month/Year reports (400-night retention), Delete Night & Clear Month/Year/All controls, native A4 PDF export, one-tap Send to Google Keep |
 | **`v1.2.0`** | `3` | Dec 30, 2026 | Cough, wheeze/breathing, moan/fever cues, loud speech detection, Ultra Low Power Mode, 8-lane timeline, raw OTA feed |
 | **`v1.1.0`** | `2` | Dec 30, 2026 | Smooth midnight UI redesign, 60 fps visualizer, OLED fade, in-app OTA updater, private source split |
 | **`v1.0.0`** | `1` | Dec 29, 2026 | Initial Android APK with screen-off foreground listening, FFT classifier, morning report, demo mode |

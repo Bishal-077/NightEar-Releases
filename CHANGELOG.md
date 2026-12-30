@@ -2,6 +2,19 @@
 
 All notable releases of **NightEar** for Android are documented here.
 
+## [1.3.0] — 2026-12-30 (`versionCode: 4`)
+### Added
+- **Night / Month / Year report views** right inside the **Report** tab with `<` / `>` period navigation, daily stacked bar chart (Month), 12-month drill-down chart (Year), and 400-night local retention.
+- **Delete & Clear controls** directly in **Report** and **History**: delete a single night, **Clear This Month**, **Clear This Year**, or **Clear History** (with two-tap inline confirmation to prevent accidental wipes).
+- **Native A4 PDF Export** (`android.graphics.pdf.PdfDocument`) for nightly, monthly, and yearly reports via the Android Save / Share / Print sheet.
+- **One-tap Send to Google Keep** opens a new Google Keep note with your complete formatted analysis (falls back to Share Sheet if Keep isn't installed).
+
+### Artifacts
+- APK: `NightEar.apk` (`70,450 bytes`, Android 8.0–15)
+- SHA-256: `c558137a65ccb1cb9c1514eea88a59a68179e6e87d311414969b13fd7334f401`
+
+---
+
 ## [1.2.0] — 2026-12-30 (`versionCode: 3`)
 ### Added
 - **Cough detection** with individual cough count, cluster grouping, and exact timestamps.
