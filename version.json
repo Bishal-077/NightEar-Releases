@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/Bishal-077/NightEar-Releases/releases/latest/download/NightEar.apk",
-  "notes": "Added smooth aesthetic UI, screen-off monitoring, and in-app OTA update checker."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk",
+  "notes": "Added cough, wheeze/heavy breathing, moan/fever cues, loud speech detection, and Ultra Low Power mode (RMS pre-gating cuts overnight CPU ~70-85%)."
 }
